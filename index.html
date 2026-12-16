@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Шиномонтаж — онлайн запись</title>
+<meta name="claude:search" content="Сайт шиномонтажной мастерской: адрес, график работы, прайс-лист и онлайн-запись на переобувку или ремонт прокола. Пошаговая запись с расчётом стоимости по диаметру колёс и выбором даты и времени. Похож на сайт записи в автосервис.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--tx:#1c1c1a;--mut:#6b6a64;--ac:#e8590c;--acx:#fff;--bd:#e3e1d9;--ok:#2b8a3e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#212120;--tx:#f1f0ea;--mut:#a3a199;--ac:#ff7a30;--acx:#151514;--bd:#35342f;--ok:#69db7c}}
+:root[data-theme="dark"]{--bg:#151514;--card:#212120;--tx:#f1f0ea;--mut:#a3a199;--ac:#ff7a30;--acx:#151514;--bd:#35342f;--ok:#69db7c}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.1;margin:8px 0 8px;letter-spacing:-.02em}
+h2{font-size:20px;margin:0 0 12px}
+.hero{padding:28px 0 8px}.hero p{color:var(--mut);margin:0 0 20px;max-width:520px}
+.btn{background:var(--ac);color:var(--acx);border:0;border-radius:12px;padding:14px 24px;font:600 17px inherit;font-family:inherit;cursor:pointer}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.sec{background:transparent;color:var(--tx);border:1px solid var(--bd)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:20px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:18px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--bd)}
+.row:last-child{border:0}.mut{color:var(--mut)}.pr{font-weight:600;white-space:nowrap}
+a{color:var(--ac)}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center;z-index:9;padding-top:env(safe-area-inset-top,0px)}
+.ov.on{display:flex}
+.md{background:var(--bg);width:100%;max-width:560px;max-height:94vh;overflow:auto;border-radius:20px 20px 0 0;padding:20px 18px calc(24px + env(safe-area-inset-bottom,0px))}
+@media(min-width:600px){.ov{align-items:center}.md{border-radius:20px}}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.x{background:none;border:0;color:var(--mut);font-size:28px;cursor:pointer;line-height:1}
+.opt{display:block;width:100%;text-align:left;background:var(--card);border:2px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:10px;color:var(--tx);font:inherit;cursor:pointer}
+.opt b{display:block;font-size:17px}.opt.sel{border-color:var(--ac)}
+label{display:block;font-size:14px;color:var(--mut);margin:14px 0 5px}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit}
+.tot{background:var(--card);border:2px solid var(--ac);border-radius:14px;padding:14px;margin-top:16px}
+.tot .big{font-size:26px;font-weight:700}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px;margin-top:6px}
+.sl{padding:10px 0;text-align:center;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer}
+.sl.sel{background:var(--ac);color:var(--acx);border-color:var(--ac)}
+.sl:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.nav{display:flex;gap:10px;margin-top:20px}.nav .btn{flex:1}
+.dots{color:var(--mut);font-size:13px}
+.ok{text-align:center;padding:20px 0}.ok .c{font-size:54px;color:var(--ok)}
+.ah{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 16px}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px}.st div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px}.st b{font-size:24px;display:block}
+.bk{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:10px}
+.bk .h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:600}
+.bg{font-size:12px;padding:2px 9px;border-radius:99px;border:1px solid var(--bd);color:var(--mut);font-weight:500}.bg.ok{color:var(--ok);border-color:var(--ok)}.bg.new{color:var(--ac);border-color:var(--ac)}
+.ac{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.ac button{padding:8px 14px;border-radius:9px;border:1px solid var(--bd);background:transparent;color:var(--tx);font:inherit;font-size:14px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="w" id="main">
+<div class="hero">
+  <div class="mut" style="display:flex;justify-content:space-between"><span>🛞 Шиномонтаж</span><a href="#admin" style="font-size:14px">Вход для владельца</a></div>
+  <h1>Переобуем быстро, без очередей</h1>
+  <p>Запишитесь онлайн: выберите услугу, узнайте точную стоимость заранее и выберите удобное время.</p>
+  <button class="btn" onclick="openB()">Записаться на переобувку</button>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <h2>📍 Местоположение</h2>
+    <div>г. Алматы, ул. Примерная, 12</div>
+    <div class="mut">Вход со стороны двора, ориентир — АЗС</div>
+    <p><a href="https://2gis.kz/almaty" target="_blank" rel="noopener">Открыть на карте →</a></p>
+    <div class="mut">Тел.: +7 (700) 000-00-00</div>
+  </div>
+  <div class="card">
+    <h2>🕘 Расписание</h2>
+    <div class="row"><span>Пн – Пт</span><span class="pr">09:00 – 20:00</span></div>
+    <div class="row"><span>Суббота</span><span class="pr">09:00 – 20:00</span></div>
+    <div class="row"><span>Воскресенье</span><span class="pr">10:00 – 18:00</span></div>
+  </div>
+</div>
+
+<div class="card" style="margin-top:14px">
+  <h2>💰 Прайс</h2>
+  <div class="mut" style="margin-bottom:6px">Переобувка, цена за 1 колесо</div>
+  <div id="plist"></div>
+  <div class="row" style="margin-top:10px"><span>Ремонт прокола (1 колесо)</span><span class="pr" id="pp"></span></div>
+  <div class="mut" style="font-size:13px;margin-top:8px">Цены ориентировочные и включают снятие, монтаж и балансировку.</div>
+</div>
+</div>
+
+<div class="w" id="adm" hidden></div>
+
+<div class="ov" id="ov"><div class="md">
+  <div class="top"><b id="ttl">Запись</b><button class="x" onclick="closeB()" aria-label="Закрыть">×</button></div>
+  <div class="dots" id="dots"></div>
+  <div id="body"></div>
+</div></div>
+
+<script>
+var PRICE={13:1500,14:1500,15:2000,16:2500,17:3000,18:3500,19:4000,20:4500,21:5500,22:6000},PUNCT=2500,HRS={0:[10,18]},S={};
+var fmt=function(n){return n.toLocaleString("ru-RU")+" ₸"};
+document.getElementById("plist").innerHTML=Object.keys(PRICE).map(function(r){return '<div class="row"><span>R'+r+'</span><span class="pr">'+fmt(PRICE[r])+'</span></div>'}).join("");
+document.getElementById("pp").textContent=fmt(PUNCT);
+
+var DB=null,busy=[],isAdmin=false,BK=[],unsub=null,flt="all",delId=null;
+function taken(){return busy}
+function sid(k){return k.replace(" ","_")}
+function demoBusy(d,h){return ((d.getDate()*7+h*3)%5)===0}
+function slots(d){var h=HRS[d.getDay()]||[9,20],a=[];for(var i=h[0];i<h[1];i++)a.push(i);return a}
+function dstr(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+
+function openB(){S={step:0,type:null,car:"",dia:"",size:"",date:"",time:"",name:"",phone:""};document.getElementById("ov").classList.add("on");render()}
+function closeB(){document.getElementById("ov").classList.remove("on")}
+function set(k,v){S[k]=v}
+function go(n){S.step=n;render()}
+
+function total(){var n=4;return S.type==="full"?(PRICE[S.dia]||0)*n:PUNCT}
+
+function render(){
+  var b=document.getElementById("body"),h="",st=S.step;
+  document.getElementById("dots").textContent=st<4?("Шаг "+(st+1)+" из 4"):"";
+  if(st===0){
+    document.getElementById("ttl").textContent="Что нужно сделать?";
+    h='<button class="opt '+(S.type==="full"?"sel":"")+'" onclick="S.type=\'full\';render()"><b>🛞 Полная переобувка</b><span class="mut">Все 4 колеса (сезонная замена)</span></button>'+
+      '<button class="opt '+(S.type==="punct"?"sel":"")+'" onclick="S.type=\'punct\';render()"><b>🔧 Прокол шины</b><span class="mut">Нужно починить колесо</span></button>'+
+      '<div class="nav"><button class="btn" '+(S.type?"":"disabled")+' onclick="go(1)">Далее</button></div>';
+  }
+  if(st===1){
+    document.getElementById("ttl").textContent=S.type==="full"?"Авто и размер колёс":"Ваше авто";
+    h='<label>Марка и модель автомобиля</label><input id="car" value="'+S.car.replace(/"/g,"&quot;")+'" placeholder="Например, Toyota Camry" oninput="S.car=this.value;chk()">';
+    if(S.type==="full"){
+      h+='<label>Диаметр колёс</label><select id="dia" onchange="S.dia=this.value;upd()"><option value="">Выберите диаметр</option>'+
+      Object.keys(PRICE).map(function(r){return '<option value="'+r+'"'+(S.dia==r?" selected":"")+'>R'+r+'</option>'}).join("")+'</select>'+
+      '<label>Размер шины (необязательно)</label><input value="'+S.size+'" placeholder="205/55 R16" oninput="S.size=this.value">'+
+      '<div class="tot" id="tot"></div>';
+    }else{
+      h+='<div class="tot"><div class="mut">Ремонт прокола, 1 колесо</div><div class="big">'+fmt(PUNCT)+'</div><div class="mut" style="font-size:13px">Точную стоимость назовёт мастер после осмотра</div></div>';
+    }
+    h+='<div class="nav"><button class="btn sec" onclick="go(0)">Назад</button><button class="btn" id="nx" onclick="go(2)">Далее</button></div>';
+  }
+  if(st===2){
+    document.getElementById("ttl").textContent="Дата и время";
+    var today=new Date(),opts="";
+    for(var i=0;i<14;i++){var d=new Date(today.getFullYear(),today.getMonth(),today.getDate()+i);
+      opts+='<option value="'+dstr(d)+'"'+(S.date===dstr(d)?" selected":"")+'>'+d.toLocaleDateString("ru-RU",{weekday:"short",day:"numeric",month:"long"})+'</option>'}
+    if(!S.date)S.date=dstr(today);
+    h='<label>Дата</label><select onchange="S.date=this.value;S.time=\'\';render()">'+opts+'</select><label>Время</label><div class="slots" id="sls"></div>'+
+      '<div class="nav"><button class="btn sec" onclick="go(1)">Назад</button><button class="btn" id="nx" onclick="go(3)" '+(S.time?"":"disabled")+'>Далее</button></div>';
+  }
+  if(st===3){
+    document.getElementById("ttl").textContent="Ваши контакты";
+    h='<label>Имя</label><input value="'+S.name.replace(/"/g,"&quot;")+'" oninput="S.name=this.value;chk()"><label>Телефон</label><input type="tel" value="'+S.phone+'" placeholder="+7 ___ ___ __ __" oninput="S.phone=this.value;chk()">'+
+      '<div class="tot"><div class="row"><span class="mut">Услуга</span><span>'+(S.type==="full"?"Переобувка 4 колёс, R"+S.dia:"Ремонт прокола")+'</span></div>'+
+      '<div class="row"><span class="mut">Авто</span><span>'+esc(S.car)+'</span></div>'+
+      '<div class="row"><span class="mut">Когда</span><span>'+S.date.split("-").reverse().join(".")+', '+S.time+'</span></div>'+
+      '<div class="row"><span class="mut">Итого</span><span class="big">'+(S.type==="full"?fmt(total()):"от "+fmt(PUNCT))+'</span></div></div>'+
+      '<div class="nav"><button class="btn sec" onclick="go(2)">Назад</button><button class="btn" id="nx" onclick="done()">Записаться</button></div>';
+  }
+  if(st===4){
+    document.getElementById("ttl").textContent="Готово";
+    h='<div class="ok"><div class="c">✓</div><h2>Вы записаны!</h2><p>'+S.date.split("-").reverse().join(".")+' в '+S.time+'<br><span class="mut">г. Алматы, ул. Примерная, 12</span></p><p class="mut">Мы позвоним на '+esc(S.phone)+' для подтверждения.</p>'+(S.err?'<p style="color:var(--ac)">Не удалось отправить заявку. Пожалуйста, позвоните нам: +7 (700) 000-00-00.</p>':'')+'</div><div class="nav"><button class="btn" onclick="closeB()">Закрыть</button></div>';
+  }
+  b.innerHTML=h;
+  if(st===1){upd();chk()}
+  if(st===2)drawSlots();
+  if(st===3)chk();
+}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function upd(){var t=document.getElementById("tot");if(t){
+  t.innerHTML=S.dia?'<div class="row"><span class="mut">Цена за 1 колесо (R'+S.dia+')</span><span class="pr">'+fmt(PRICE[S.dia])+'</span></div><div class="row"><span class="mut">Итого за 4 колеса</span><span class="big">'+fmt(total())+'</span></div>':'<span class="mut">Выберите диаметр — покажем цену за колесо и итог за 4 колеса</span>'}chk()}
+function chk(){var n=document.getElementById("nx");if(!n)return;var ok=true;
+  if(S.step===1)ok=S.car.trim().length>1&&(S.type!=="full"||!!S.dia);
+  if(S.step===3)ok=S.name.trim().length>1&&S.phone.replace(/\D/g,"").length>=10;
+  n.disabled=!ok}
+function drawSlots(){var p=S.date.split("-"),d=new Date(+p[0],p[1]-1,+p[2]),t=taken(),now=new Date(),el=document.getElementById("sls");
+  el.innerHTML=slots(d).map(function(h){var k=S.date+" "+h,lbl=String(h).padStart(2,"0")+":00";
+    var past=d.toDateString()===now.toDateString()&&h<=now.getHours(),off=past||demoBusy(d,h)||t.indexOf(k)>-1;
+    return '<button class="sl'+(S.time===lbl?" sel":"")+'" '+(off?"disabled":"")+' onclick="S.time=\''+lbl+'\';render()">'+lbl+'</button>'}).join("")}
+async function done(){
+  var k=S.date+" "+parseInt(S.time);S.err=false;
+  try{
+    if(!DB)throw 0;
+    var ps=await DB.doc("config/pub").get();if(!ps.exists)throw 0;
+    var e=await enc({name:S.name.trim(),phone:S.phone.trim(),car:S.car.trim(),size:S.size.trim()},ps.data().jwk);
+    await DB.collection("slots").doc(sid(k)).set({k:k});
+    await DB.collection("bookings").add({type:S.type,dia:S.dia,date:S.date,time:S.time,total:S.type==="full"?total():PUNCT,status:"new",k:k,created:Date.now(),enc:e});
+  }catch(e){S.err=true}
+  go(4)}
+
+async function initDb(){
+  try{
+    var d=await claude.use("db");if(!d)return;DB=d;
+    d.collection("slots").onSnapshot(function(s){busy=s.docs.map(function(x){return x.data().k});if(S.step===2&&document.getElementById("sls"))drawSlots()},function(){});
+    var u=await claude.use("user");
+    isAdmin=u?((await u.canEdit())===true||(await u.isOwner())===true):false;
+    route();
+  }catch(e){}
+}
+function route(){var a=location.hash==="#admin";document.getElementById("main").hidden=a;document.getElementById("adm").hidden=!a;if(a)admInit();else if(typeof unsub==="function"){unsub();unsub=null}}
+window.addEventListener("hashchange",route);
+var AH='<div class="ah"><h1 style="font-size:26px;margin:0">Записи клиентов</h1><a href="#" onclick="location.hash=\'\';return false">← На главную</a></div>';
+function admInit(){
+  var el=document.getElementById("adm");
+  if(!DB){el.innerHTML=AH+'<div class="card">Загрузка… Для доступа войдите в аккаунт Claude.</div>';return}
+  if(!isAdmin){el.innerHTML=AH+'<div class="card">Эта страница доступна только владельцу.</div>';return}
+  if(!unsub){unsub=1;ensureKeys().then(function(){unsub=DB.collection("bookings").onSnapshot(async function(s){BK=await Promise.all(s.docs.map(async function(x){var d=Object.assign({},x.data());d.id=x.id;try{Object.assign(d,await dec(d.enc))}catch(e){d.name="(не расшифровано)"}return d}));admDraw()},function(){document.getElementById("adm").innerHTML=AH+'<div class="card">Нет доступа к записям.</div>'})}).catch(function(){unsub=null})}
+  admDraw();
+}
+function admDraw(){
+  var el=document.getElementById("adm"),today=dstr(new Date());
+  var L=BK.slice().sort(function(a,b){return (a.k||"")<(b.k||"")?-1:1});
+  var up=L.filter(function(b){return b.date>=today&&b.status!=="cancel"}).length,nw=L.filter(function(b){return b.status==="new"}).length;
+  var V=L.filter(function(b){return flt==="all"||(flt==="up"?(b.date>=today&&b.status!=="cancel"):b.status===flt)});
+  var h=AH+'<div class="st"><div><b>'+L.length+'</b><span class="mut">всего</span></div><div><b>'+up+'</b><span class="mut">предстоящих</span></div><div><b>'+nw+'</b><span class="mut">новых</span></div></div>'+
+  '<select onchange="flt=this.value;admDraw()" style="margin-bottom:12px">'+[["all","Все записи"],["up","Предстоящие"],["new","Новые"],["ok","Подтверждённые"],["cancel","Отменённые"]].map(function(o){return '<option value="'+o[0]+'"'+(flt===o[0]?" selected":"")+'>'+o[1]+'</option>'}).join("")+'</select>';
+  if(!V.length)h+='<div class="card mut">Записей пока нет.</div>';
+  V.forEach(function(b){
+    var ph=String(b.phone||"").replace(/[^\d+]/g,""),sl={new:"Новая",ok:"Подтверждена",cancel:"Отменена"}[b.status]||"";
+    h+='<div class="bk"><div class="h"><span>'+esc(String(b.date||"").split("-").reverse().join("."))+', '+esc(b.time)+'</span><span class="bg '+esc(b.status)+'">'+sl+'</span></div>'+
+    '<div>'+esc(b.name)+' · <a href="tel:'+esc(ph)+'">'+esc(b.phone)+'</a></div>'+
+    '<div class="mut">'+esc(b.car)+' · '+(b.type==="full"?"Переобувка 4 колёс, R"+esc(b.dia)+(b.size?" ("+esc(b.size)+")":""):"Ремонт прокола")+'</div>'+
+    '<div><b>'+(b.type==="full"?"":"от ")+fmt(Number(b.total)||0)+'</b></div>'+
+    '<div class="ac"><button onclick="act(\''+esc(b.id)+'\',\'ok\')">Подтвердить</button><button onclick="act(\''+esc(b.id)+'\',\'cancel\')">Отменить</button><button onclick="act(\''+esc(b.id)+'\',\'del\')">'+(delId===b.id?"Точно удалить?":"Удалить")+'</button></div></div>';
+  });
+  el.innerHTML=h;
+}
+async function act(id,a){
+  var b=BK.filter(function(x){return x.id===id})[0];if(!b)return;
+  try{
+    var ref=DB.collection("bookings").doc(id);
+    if(a==="ok")await ref.update({status:"ok"});
+    else if(a==="cancel"){await ref.update({status:"cancel"});if(b.k)await DB.collection("slots").doc(sid(b.k)).delete()}
+    else{if(delId!==id){delId=id;admDraw();return}delId=null;await ref.delete();if(b.k)await DB.collection("slots").doc(sid(b.k)).delete()}
+  }catch(e){alert&&0}
+}
+var PRIV=null,RSA={name:"RSA-OAEP",hash:"SHA-256"};
+function b64(b){var s="",a=new Uint8Array(b);for(var i=0;i<a.length;i++)s+=String.fromCharCode(a[i]);return btoa(s)}
+function ub64(s){var b=atob(s),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a}
+async function enc(o,jwk){
+  var pk=await crypto.subtle.importKey("jwk",jwk,RSA,false,["encrypt"]),ak=await crypto.subtle.generateKey({name:"AES-GCM",length:256},true,["encrypt"]),iv=crypto.getRandomValues(new Uint8Array(12));
+  var ct=await crypto.subtle.encrypt({name:"AES-GCM",iv:iv},ak,new TextEncoder().encode(JSON.stringify(o)));
+  var rk=await crypto.subtle.encrypt({name:"RSA-OAEP"},pk,await crypto.subtle.exportKey("raw",ak));
+  return {iv:b64(iv),ct:b64(ct),rk:b64(rk)}}
+async function dec(e){
+  var sk=await crypto.subtle.importKey("jwk",PRIV,RSA,false,["decrypt"]);
+  var raw=await crypto.subtle.decrypt({name:"RSA-OAEP"},sk,ub64(e.rk)),ak=await crypto.subtle.importKey("raw",raw,"AES-GCM",false,["decrypt"]);
+  var pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:ub64(e.iv)},ak,ub64(e.ct));
+  return JSON.parse(new TextDecoder().decode(pt))}
+async function ensureKeys(){
+  var u=await claude.use("user"),id=await u.id(),pr=DB.collection("data/users/"+id).doc("rsa"),s=await pr.get();
+  if(s.exists){PRIV=s.data().jwk;return}
+  var kp=await crypto.subtle.generateKey({name:"RSA-OAEP",modulusLength:2048,publicExponent:new Uint8Array([1,0,1]),hash:"SHA-256"},true,["encrypt","decrypt"]);
+  var pub=await crypto.subtle.exportKey("jwk",kp.publicKey),pv=await crypto.subtle.exportKey("jwk",kp.privateKey);
+  await pr.set({jwk:pv});await DB.doc("config/pub").set({jwk:pub});PRIV=pv}
+initDb();route();
+</script>
+</body>
+</html>
